@@ -1,1 +1,3 @@
-Welcome to the haggle_bot wiki!
+# Haggle Bot
+
+haggle-botはSLACKでハグルをするためのBotです。
